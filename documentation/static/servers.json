@@ -34,6 +34,18 @@
     ]
   },
   {
+    "id": "androidnexus",
+    "name": "AndroidNexus",
+    "description": "Android Enterprise device management: check device support, investigate your fleet and confirm policy changes",
+    "url": "https://api.androidnexus.ai/mcp",
+    "link": "https://github.com/devicenexus/androidnexus-ai-plugins",
+    "installation_notes": "Hosted server. Sign in with your DeviceNexus account (OAuth) when goose first connects.",
+    "is_builtin": false,
+    "endorsed": false,
+    "environmentVariables": [],
+    "type": "streamable-http"
+  },
+  {
     "id": "apify",
     "name": "Apify",
     "description": "Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store \u26a1",
@@ -239,6 +251,18 @@
     "url": "http://localhost:3000/mcp",
     "link": "https://github.com/nickytonline/dev-to-mcp",
     "installation_notes": "This is a local extension. You must first clone, install, and run the Dev.to MCP server locally before adding this extension.",
+    "is_builtin": false,
+    "endorsed": false,
+    "environmentVariables": [],
+    "type": "streamable-http"
+  },
+  {
+    "id": "deviceview",
+    "name": "DeviceView",
+    "description": "Remote view, control and unattended access for Linux, Windows, macOS and Android devices",
+    "url": "https://api.deviceview.ai/mcp",
+    "link": "https://github.com/devicenexus/deviceview-ai-plugins",
+    "installation_notes": "Hosted server. Sign in with your DeviceNexus account (OAuth) when goose first connects.",
     "is_builtin": false,
     "endorsed": false,
     "environmentVariables": [],
